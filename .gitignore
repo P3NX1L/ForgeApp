@@ -1,0 +1,13 @@
+# Personal test files
+forge.db
+
+# Python
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/
+*.env
+.DS_Store
+.idea/
+.vscode/
